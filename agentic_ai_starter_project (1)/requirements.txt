@@ -1,0 +1,7 @@
+openai
+langchain
+duckduckgo-search
+wikipedia
+requests
+gradio
+python-dotenv
